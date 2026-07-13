@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "FALSE 9",
+    "slug": "false9",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/f9.png",
+    "scheme": "false9",
+    "userInterfaceStyle": "automatic",
+
+    "ios": {
+      "supportsTablet": true
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/f9.png",
+        "backgroundColor": "#05152E"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/f9.png"
+    },
+
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/f9.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#05152E"
+        }
+      ]
+    ],
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
