@@ -4,39 +4,35 @@
     "slug": "false9",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/f9.png",
+    "icon": "./assets/images/F9.png",
     "scheme": "false9",
     "userInterfaceStyle": "automatic",
-
     "ios": {
       "supportsTablet": true
     },
-
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/f9.png",
+        "foregroundImage": "./assets/images/F9.png",
         "backgroundColor": "#05152E"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.zeez09.false9"
     },
-
     "web": {
       "output": "static",
-      "favicon": "./assets/images/f9.png"
+      "favicon": "./assets/images/F9.png"
     },
-
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/f9.png",
+          "image": "./assets/images/F9.png",
           "resizeMode": "contain",
           "backgroundColor": "#05152E"
         }
       ]
     ],
-
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
